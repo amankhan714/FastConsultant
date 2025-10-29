@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Consultant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="logo.png" alt="Fast Consultant Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="section-box hero">
+    <div class="hero-container">
+        <!-- Left Side Text -->
+        <div class="hero-text">
+            <h4 class="brand-name">Fast Consultant</h4>
+            <h1>Aman Khan</h1>
+            <p>
+                A professional specializing in Tax, Finance, and Consulting.  
+                I help clients achieve their business and personal financial goals by providing expert advice and practical solutions.
+            </p>
+        </div>
+
+        <!-- Right Side Image -->
+        <div class="hero-image">
+            <img src="aman-profile.jpg" alt="Aman Khan">
+        </div>
+    </div>
+</section>
+
+
+    <!-- About Section -->
+   <section id="about" class="section-box about">
+    <div class="about-container">
+        <!-- Left Side Image -->
+        <div class="about-image">
+            <img src="aman-profile1.jpg" alt="Aman Khan">
+        </div>
+
+        <!-- Right Side Text -->
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+                Hi, I am Aman Khan, a dedicated professional with extensive experience in Tax, Finance, and Consulting.  
+                Over the years, I have assisted numerous clients in achieving their financial and business goals through practical solutions and expert advice.  
+                My mission is to provide trustworthy, efficient, and personalized consulting services that empower businesses and individuals alike.
+            </p>
+        </div>
+    </div>
+</section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-box services">
+    <div class="section-content">
+        <h2>Registration With:</h2>
+        <div class="service-boxes">
+            <div class="service-box">
+                <h3>PEC Registration</h3>
+                <p>Complete registration with all required business and tax codes.</p>
+            </div>
+            <div class="service-box">
+                <h3>SECP</h3>
+                <p>Company registration and compliance with SECP standards.</p>
+            </div>
+            <div class="service-box">
+                <h3>Sole Proprietor</h3>
+                <p>Business setup for individual entrepreneurs and freelancers.</p>
+            </div>
+            <div class="service-box">
+                <h3>Chamber</h3>
+                <p>Membership registration and business verification through Chamber.</p>
+            </div>
+            <div class="service-box">
+                <h3>FBR</h3>
+                <p>Tax registration, NTN, and related financial documentation.</p>
+            </div>
+            <div class="service-box">
+                <h3>Notice Reply / Objections</h3>
+                <p>Assistance in drafting and responding to FBR notices and objections.</p>
+            </div>
+            <div class="service-box">
+                <h3>Audit Report & Accounts</h3>
+                <p>Preparation of audit reports and financial account management.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-box contact">
+        <div class="section-content">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" placeholder="Your Phone" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p> ☎  051-8739949</p>
+                <p> 📞 +92311-0932015, +92320-9537414</p>
+                <p> 📧  amankhankpk156@gmail.com</p>
+                <p> 📍 Office No.12, 3rd Floor, Mujahid Plaza, Blue Area Islamabad</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Fast Consultant. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+  (function(){
+      emailjs.init("YOUR_PUBLIC_KEY"); // example: 8n5BqSdFJcA1XYZ
+  })();
+
+  document.getElementById('contact-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', this)
+          .then(function() {
+              document.getElementById('status').innerText = "✅ Message sent successfully!";
+          }, function(error) {
+              document.getElementById('status').innerText = "❌ Failed to send: " + JSON.stringify(error);
+          });
+  });
+</script>
+
+</body>
+</html>
